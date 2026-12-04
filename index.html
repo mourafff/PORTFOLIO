@@ -1,16 +1,205 @@
-HTML
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-    <meta charset="UTF-8">
-    <title>Meu Portfólio DevOps</title>
-    </head>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luís Fernando de Moura | Projetista Mecânico</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        background:#f5f7fa;
+        color:#333;
+        line-height:1.6;
+    }
+
+    header{
+        background:#0a66c2;
+        color:white;
+        padding:60px 20px;
+        text-align:center;
+    }
+
+    header h1{
+        font-size:3rem;
+        margin-bottom:10px;
+    }
+
+    header p{
+        font-size:1.2rem;
+        opacity:0.95;
+    }
+
+    .container{
+        width:90%;
+        max-width:1200px;
+        margin:auto;
+        padding:40px 0;
+    }
+
+    section{
+        background:white;
+        margin-bottom:25px;
+        padding:30px;
+        border-radius:10px;
+        box-shadow:0 2px 8px rgba(0,0,0,.08);
+    }
+
+    h2{
+        color:#0a66c2;
+        margin-bottom:15px;
+    }
+
+    .skills{
+        display:flex;
+        flex-wrap:wrap;
+        gap:10px;
+    }
+
+    .skill{
+        background:#0a66c2;
+        color:white;
+        padding:10px 15px;
+        border-radius:20px;
+        font-size:14px;
+    }
+
+    .timeline-item{
+        margin-bottom:20px;
+        border-left:3px solid #0a66c2;
+        padding-left:15px;
+    }
+
+    .timeline-item h3{
+        color:#222;
+    }
+
+    .contact a{
+        color:#0a66c2;
+        text-decoration:none;
+        font-weight:bold;
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        background:#1f2937;
+        color:white;
+    }
+
+    @media(max-width:768px){
+        header h1{
+            font-size:2rem;
+        }
+    }
+</style>
+</head>
 <body>
-<h1>Olá, Mundo! Este é meu Portfólio.</h1>
-<p>Estou aprendendo Git, GitHub e DevOps.</p>
-<ul>
-<li>Projeto 1: Configurando Ambiente</li>
-<li>Projeto 2: Meu primeiro site</li>
-</ul>
+
+<header>
+    <h1>Luís Fernando de Moura</h1>
+    <p>Projetista Mecânico • Tecnólogo em Fabricação Mecânica • Especialista em Autodesk Inventor</p>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>Sobre Mim</h2>
+        <p>
+            Profissional com ampla experiência em projetos mecânicos,
+            automação industrial, documentação técnica, desenvolvimento
+            de equipamentos e modelagem 3D. Atuação em empresas dos
+            segmentos automotivo, aeroespacial, óleo e gás e automação,
+            contribuindo com soluções de engenharia focadas em produtividade,
+            padronização e redução de custos.
+        </p>
+    </section>
+
+    <section>
+        <h2>Principais Competências</h2>
+
+        <div class="skills">
+            <div class="skill">Autodesk Inventor</div>
+            <div class="skill">CATIA V5</div>
+            <div class="skill">Siemens NX</div>
+            <div class="skill">Projetos Mecânicos</div>
+            <div class="skill">Automação Industrial</div>
+            <div class="skill">Documentação Técnica</div>
+            <div class="skill">Diagramas Hidráulicos</div>
+            <div class="skill">S1000D</div>
+            <div class="skill">ATA 2200</div>
+            <div class="skill">Desenho Técnico</div>
+            <div class="skill">Manufatura</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Experiência Profissional</h2>
+
+        <div class="timeline-item">
+            <h3>Projetista Mecânico Sênior</h3>
+            <strong>Promon Engenharia</strong>
+            <p>2023 - 2024</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Projetista Mecânico Pleno</h3>
+            <strong>Aker Solutions</strong>
+            <p>Desenvolvimento de procedimentos de montagem para equipamentos submarinos, diagramas hidráulicos e estudos de reuso de equipamentos.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Projetista Mecânico</h3>
+            <strong>Avtomatvs Automação Industrial</strong>
+            <p>Projetos de automação industrial e tropicalização de equipamentos.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Projetista Mecânico</h3>
+            <strong>E-Max Automação</strong>
+            <p>Melhorias em máquinas automatizadas e desenvolvimento de soluções para o setor automotivo.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Projetos e Áreas de Atuação</h2>
+
+        <ul>
+            <li>Projetos de automação industrial</li>
+            <li>Equipamentos submarinos para óleo e gás</li>
+            <li>Desenvolvimento de dispositivos de solda</li>
+            <li>Elaboração de manuais técnicos</li>
+            <li>Modelagem 3D e detalhamento mecânico</li>
+            <li>Estudos de redução de CAPEX</li>
+            <li>Melhorias contínuas e produtividade industrial</li>
+        </ul>
+    </section>
+
+    <section class="contact">
+        <h2>Contato</h2>
+
+        <p>
+            LinkedIn:
+            <a href="https://br.linkedin.com/in/luisfmoura" target="_blank">
+                linkedin.com/in/luisfmoura
+            </a>
+        </p>
+
+        <p>E-mail: seuemail@exemplo.com</p>
+        <p>Localização: Caçapava - SP, Brasil</p>
+    </section>
+
+</div>
+
+<footer>
+    © 2026 Luís Fernando de Moura | Portfólio Profissional
+</footer>
+
 </body>
 </html>
